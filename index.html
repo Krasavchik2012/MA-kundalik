@@ -618,6 +618,7 @@
           <button onclick="switchTab('schedule')" id="tabSchedule" class="px-4 py-2 text-sm font-semibold border-b-2 border-transparent text-slate-500 whitespace-nowrap transition"><i class="fa-solid fa-calendar-days mr-1 text-brand-500"></i> Dars Jadvali</button>
           <button onclick="switchTab('chsbPrep')" id="tabChsbPrep" class="px-4 py-2 text-sm font-semibold border-b-2 border-transparent text-amber-500 whitespace-nowrap transition"><i class="fa-solid fa-graduation-cap mr-1"></i> CHSB ga tayyorgarlik</button>
           <button onclick="switchTab('ecoSchool')" id="tabEcoSchool" class="px-4 py-2 text-sm font-semibold border-b-2 border-transparent text-emerald-600 whitespace-nowrap transition"><i class="fa-solid fa-leaf mr-1"></i> EcoSchool</button>
+          <button onclick="switchTab('hadiyaBook')" id="tabHadiyaBook" class="px-4 py-2 text-sm font-semibold border-b-2 border-transparent text-violet-600 whitespace-nowrap transition"><i class="fa-solid fa-book-open mr-1"></i> HadiyaBook</button>
           <button onclick="switchTab('piimaLogin')" id="tabPiimaLogin" class="px-4 py-2 text-sm font-semibold border-b-2 border-transparent text-sky-500 whitespace-nowrap transition"><i class="fa-solid fa-right-to-bracket mr-1"></i> PIIMA CHSB Login</button>
           <button onclick="switchTab('chats')" id="tabChats" class="px-4 py-2 text-sm font-semibold border-b-2 border-transparent text-brand-500 whitespace-nowrap transition"><i class="fa-solid fa-comments mr-1"></i> Sinf Guruhlari va Chatlar</button>
         </div>
@@ -753,6 +754,23 @@
           </a>
         </div>
         <iframe src="https://eco-romitan-schools1.lovable.app/auth" title="EcoSchool Uzbekistan" width="100%" height="calc(100% - 58px)" style="border:0; background:white;" allow="clipboard-read; clipboard-write; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+
+      <!-- HADIYABOOK TAB -->
+      <div id="contentHadiyaBook" class="hidden glass-card rounded-3xl border border-white/40 dark:border-slate-700 shadow-sm overflow-hidden" style="height: 820px;">
+        <div class="flex items-center justify-between gap-3 px-4 py-3 border-b border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/50">
+          <div class="flex items-center gap-2 min-w-0">
+            <i class="fa-solid fa-book-open text-violet-600"></i>
+            <div class="min-w-0">
+              <h3 class="font-bold text-sm text-slate-800 dark:text-slate-100">HADIYABOOK — Yangi kitoblar</h3>
+              <p class="text-[10px] text-slate-500 dark:text-slate-400">Kitoblarni MA Kundalik ichida ko‘rish</p>
+            </div>
+          </div>
+          <a href="https://hadya-book-edu.lovable.app/yangi-kitoblar" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-semibold transition">
+            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> Alohida ochish
+          </a>
+        </div>
+        <iframe src="https://hadya-book-edu.lovable.app/yangi-kitoblar" title="HADIYABOOK — Yangi kitoblar" width="100%" height="calc(100% - 58px)" style="border:0; background:white;" allow="clipboard-read; clipboard-write; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
 
       <!-- PIIMA CHSB LOGIN TAB -->
@@ -1786,7 +1804,7 @@
     }
 
     function switchTab(tab) {
-      ['Grades', 'Final100', 'Courses', 'Schedule', 'ChsbPrep', 'EcoSchool', 'PiimaLogin', 'Chats'].forEach(t => {
+      ['Grades', 'Final100', 'Courses', 'Schedule', 'ChsbPrep', 'EcoSchool', 'HadiyaBook', 'PiimaLogin', 'Chats'].forEach(t => {
         const el = document.getElementById('content' + t);
         const btn = document.getElementById('tab' + t);
         if (el) el.classList.add('hidden');
